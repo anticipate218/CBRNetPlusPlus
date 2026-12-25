@@ -6,7 +6,7 @@ PyTorch code and trained weights of CBRNet++, together with the code of the twel
 
 ![Overview of CBRNet++](assets/overview.png)
 
-[Abstract](#abstract) · [Results](#results) · [Weights and evaluation](#weights-and-evaluation) · [Installation](#installation) · [Datasets](#datasets) · [Training](#training-the-compared-methods) · [Licences](#third-party-code-and-licences)
+[Abstract](#abstract) · [Results](#results) · [Weights and evaluation](#weights-and-evaluation) · [Installation](#installation) · [Datasets](#datasets) · [Training](#training-the-compared-methods) · [Licence](#licence)
 
 ## Abstract
 
@@ -184,7 +184,9 @@ train.py      training of the compared methods
 test.py       evaluation of CBRNet++ and the compared methods
 ```
 
-## Third-party code and licences
+## Licence
+
+The code of this repository is released under the [Apache License 2.0](LICENSE), except for the third-party files below, which keep their own licences.
 
 | Files | Source | Licence |
 |---|---|---|
